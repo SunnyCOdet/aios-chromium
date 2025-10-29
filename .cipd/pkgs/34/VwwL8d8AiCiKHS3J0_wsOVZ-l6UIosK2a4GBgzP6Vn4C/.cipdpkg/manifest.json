@@ -1,0 +1,13 @@
+{
+  "format_version": "1.1",
+  "package_name": "skia/tools/goldctl/windows-amd64",
+  "install_mode": "copy",
+  "actual_install_mode": "copy",
+  "files": [
+    {
+      "name": "goldctl.exe",
+      "size": 55575040,
+      "hash": "S2PrLLKEwip0sB0-b7SAH42TDyIvkVPXw2tY16lLMAEC"
+    }
+  ]
+}

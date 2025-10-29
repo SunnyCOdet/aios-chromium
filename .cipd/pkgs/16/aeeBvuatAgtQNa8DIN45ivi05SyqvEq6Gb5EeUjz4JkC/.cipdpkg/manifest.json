@@ -1,0 +1,19 @@
+{
+  "format_version": "1.1",
+  "package_name": "build/siso/windows-amd64",
+  "version_file": ".versions/siso.exe.cipd_version",
+  "actual_install_mode": "copy",
+  "files": [
+    {
+      "name": "siso.exe",
+      "size": 40105472,
+      "executable": true,
+      "hash": "05apg0grUE3VsEcQqmRpUC05kVxF8hMh6FjykwWeCYsC"
+    },
+    {
+      "name": ".versions/siso.exe.cipd_version",
+      "size": 113,
+      "hash": "Y2KQ9JJ_-n6YTtc4YLf48grx-JMcbL-hNpbsT2bMo08C"
+    }
+  ]
+}
